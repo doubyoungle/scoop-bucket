@@ -22,6 +22,7 @@ scoop bucket add doubyoungle https://github.com/doubyoungle/scoop-bucket
 | [misterdownloadmanager](bucket/misterdownloadmanager.json) | Fast, resumable download manager with browser integration, video/torrent support, and an MCP server |
 | [pi-agent-desktop](bucket/pi-agent-desktop.json) | Pi - A cross-platform AI coding agent, bringing the Claude Code experience to your desktop. No environment setup, no terminal commands. |
 | [pi-desktop](bucket/pi-desktop.json) | Local-first AI coding agent desktop client |
+| [workbuddy-cn](bucket/workbuddy-cn.json) | 腾讯云推出的 AI Agent 办公助手，可自主规划并交付多模态复杂任务结果 |
 
 ```pwsh
 scoop install doubyoungle/argus_windedge
@@ -31,6 +32,7 @@ scoop install doubyoungle/clipboardx
 scoop install doubyoungle/misterdownloadmanager
 scoop install doubyoungle/pi-agent-desktop
 scoop install doubyoungle/pi-desktop
+scoop install doubyoungle/workbuddy-cn
 ```
 
 ## Automation
