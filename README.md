@@ -16,11 +16,17 @@ scoop bucket add doubyoungle https://github.com/doubyoungle/scoop-bucket
 | Manifest | Description |
 | --- | --- |
 | [argus_windedge](bucket/argus_windedge.json) | A modern task manager for Windows |
+| [cc-go](bucket/cc-go.json) | CC Desktop - Claude Code CLI desktop host (Electron + official Agent SDK, reuses ~/.claude) |
 | [misterdownloadmanager](bucket/misterdownloadmanager.json) | Fast, resumable download manager with browser integration, video/torrent support, and an MCP server |
+| [pi-agent-desktop](bucket/pi-agent-desktop.json) | Pi - A cross-platform AI coding agent, bringing the Claude Code experience to your desktop. No environment setup, no terminal commands. |
+| [pi-desktop](bucket/pi-desktop.json) | Local-first AI coding agent desktop client |
 
 ```pwsh
 scoop install doubyoungle/argus_windedge
+scoop install doubyoungle/cc-go
 scoop install doubyoungle/misterdownloadmanager
+scoop install doubyoungle/pi-agent-desktop
+scoop install doubyoungle/pi-desktop
 ```
 
 ## Automation

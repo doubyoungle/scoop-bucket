@@ -1,0 +1,29 @@
+{
+    "version": "0.25.1",
+    "description": "Local-first AI coding agent desktop client",
+    "homepage": "https://www.aiuo.net",
+    "license": "LGPL-3.0-or-later",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/vastsa/PI-Desktop/releases/download/v0.25.1/PI-Desktop-Portable-0.25.1.zip",
+            "hash": "11a37ce5312061078ad1d38dee9b04ccfa637909a33cc0372e95077e1d8c1be7"
+        }
+    },
+    "bin": "PI-Desktop.exe",
+    "shortcuts": [
+        [
+            "PI-Desktop.exe",
+            "PI Desktop"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/vastsa/PI-Desktop"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/vastsa/PI-Desktop/releases/download/v$version/PI-Desktop-Portable-$version.zip"
+            }
+        }
+    }
+}
