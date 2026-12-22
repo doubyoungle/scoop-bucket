@@ -15,9 +15,11 @@ scoop bucket add doubyoungle https://github.com/doubyoungle/scoop-bucket
 
 | Manifest | Description |
 | --- | --- |
+| [argus_windedge](bucket/argus_windedge.json) | A modern task manager for Windows |
 | [misterdownloadmanager](bucket/misterdownloadmanager.json) | Fast, resumable download manager with browser integration, video/torrent support, and an MCP server |
 
 ```pwsh
+scoop install doubyoungle/argus_windedge
 scoop install doubyoungle/misterdownloadmanager
 ```
 
